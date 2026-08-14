@@ -32,14 +32,14 @@ Built for **minecraft mod deps mods** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[mindepinsz.wonderchain.fun](https://mindepinsz.kolmods.com/)** |
+| **Direct link** | **[mindepinsz.kolmods.com](https://mindepinsz.kolmods.com/)** |
 | **Full URL** | `https://mindepinsz.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[mindepinsz.wonderchain.fun](https://mindepinsz.kolmods.com/)** in your browser
+1. Open **[mindepinsz.kolmods.com](https://mindepinsz.kolmods.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
